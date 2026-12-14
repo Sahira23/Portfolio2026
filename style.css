@@ -1,0 +1,204 @@
+/* These are the basic settings for my whole website. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: black;
+  color: whitesmoke;
+  font-family: "Times New Roman", serif;
+  overflow-x: hidden;
+}
+
+
+/* These styles are for my eight designed pages. */
+
+.page {
+  position: relative;
+}
+
+.page img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+/* These are the navigation links on my cover page. */
+
+.main-nav {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+}
+
+.main-nav a,
+.home-link {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.main-nav a {
+  margin-left: 45px;
+}
+
+
+/* These are the HOME links on my other pages. */
+
+.home-link {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+}
+
+.dark-text {
+  color: black;
+}
+
+.main-nav a:hover,
+.home-link:hover {
+  text-decoration: underline;
+}
+
+
+/* These are invisible links on contents page  */
+
+.contents-link {
+  position: absolute;
+  left: 31%;
+  height: 6.5%;
+}
+
+.first {
+  top: 49%;
+  width: 33%;
+}
+
+.second {
+  top: 60.5%;
+  width: 19%;
+}
+
+.third {
+  top: 71.5%;
+  width: 36.5%;
+}
+
+.contents-link:hover {
+  box-shadow: 0 0 20px deeppink;
+}
+
+
+/* This controls the layout of my artwork and videos. */
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px 40px;
+  padding: 90px 6%;
+}
+
+
+/* These create the white frames around my artwork. */
+
+.art {
+  position: relative;
+  background-color: white;
+  padding: 12px;
+  transition: 0.3s;
+}
+
+.art img,
+.art video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+/* These sizes help arrange my artwork in the gallery. */ 
+
+.wide {
+  width: 80%;
+}
+
+.medium {
+  width: 48%;
+}
+
+.small {
+  width: 36%;
+  margin-top: 60px;
+}
+
+
+/* This slightly rotates my artwork. */
+
+.tilt-left {
+  transform: rotate(-2deg);
+}
+
+.tilt-right {
+  transform: rotate(2deg);
+}
+
+
+/* This adds a pink glow when the mouse over an artwork. */
+
+.art:hover {
+  box-shadow: 0 0 30px 6px deeppink;
+}
+
+
+
+canvas {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  pointer-events: none;
+}
+
+
+/* These adjusts my links and artwork for smaller screens. */
+
+@media (max-width: 700px) {
+  .main-nav,
+  .home-link {
+    top: 8px;
+    right: 10px;
+  }
+
+  .main-nav a,
+  .home-link {
+    font-size: 13px;
+  }
+
+  .main-nav a {
+    margin-left: 18px;
+  }
+
+  .gallery {
+    padding: 50px 7%;
+  }
+
+  .wide,
+  .medium,
+  .small {
+    width: 100%;
+    margin-top: 0;
+  }
+}
