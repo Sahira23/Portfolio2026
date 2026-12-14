@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+
+  <link rel="stylesheet" type="text/css" href="./style.css">
+  <meta charset="utf-8" />
+
+  <!-- this will help adjust to screen sizes -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sahira Ghai | Portfolio 2026</title>
+</head>
+
+<body>
+  <main>
+
+    <!-- PAGE 1 -->
+
+    <div class="page" id="home">
+      <img src="assets/pages/1.png" width="2000" height="1429" alt="Portfolio cover">
+
+      <!-- These links will take viewers to different parts of my portfolio -->
+
+      <div class="main-nav">
+        <a href="#about">ABOUT ME</a>
+        <a href="#contents">ARTWORK</a>
+        <a href="#contact">CONTACT</a>
+      </div>
+    </div>
+
+    <!-- PAGE 2: ABOUT ME -->
+
+    <div class="page" id="about">
+      <img src="assets/pages/2.png" width="2000" height="1429" alt="About me page">
+      <a class="home-link dark-text" href="#home">HOME</a>
+    </div>
+
+    <!-- PAGE 3: CONTENTS -->
+
+    <div class="page" id="contents">
+      <img src="assets/pages/3.png" width="2000" height="1429" alt="Contents: 3D Animations, 2D Art, Traditional Art">
+      <a class="home-link" href="#home">HOME</a>
+
+      <!-- These invisible links sit over the section names in my design -->
+
+      <a class="contents-link first" href="#animations" aria-label="3D Animations"></a>
+      <a class="contents-link second" href="#two-d" aria-label="2D Art"></a>
+      <a class="contents-link third" href="#traditional" aria-label="Traditional Art"></a>
+    </div>
+
+    <!-- PAGE 4: 3D ANIMATIONS -->
+
+    <div class="page" id="animations">
+      <img src="assets/pages/4.png" width="2000" height="1429" alt="3D Animations">
+      <a class="home-link" href="#home">HOME</a>
+    </div>
+
+    <!-- My 3D projects -->
+
+    <div class="gallery">
+      <div class="art wide tilt-left">
+        <video src="videos/altar.mp4" controls playsinline></video>
+      </div>
+
+      <div class="art medium tilt-right">
+        <img src="assets/art/Duflo_final.gif" alt="Animated sun character">
+      </div>
+
+      <div class="art small tilt-left">
+        <video src="videos/christmas render_1_1.mp4" controls muted loop playsinline></video>
+      </div>
+    </div>
+
+    <!-- PAGE 5: 2D ART -->
+
+    <div class="page" id="two-d">
+      <img src="assets/pages/5.png" width="2000" height="1429" alt="2D Art">
+      <a class="home-link" href="#home">HOME</a>
+    </div>
+
+    <!-- My 2D collage project -->
+
+    <div class="gallery">
+      <div class="art wide tilt-right">
+        <video src="videos/project 1 final_1.mp4" controls muted loop playsinline></video>
+      </div>
+    </div>
+
+    <!-- PAGE 6: TRADITIONAL ART -->
+
+    <div class="page" id="traditional">
+      <img src="assets/pages/6.png" width="2000" height="1429" alt="Traditional Art">
+      <a class="home-link" href="#home">HOME</a>
+    </div>
+
+    <!-- My traditional artwork -->
+
+    <div class="gallery">
+      <div class="art medium tilt-left">
+        <img src="assets/art/traditional-1.jpg" alt="Ink drawing of a winged couple wrapped in red threads">
+      </div>
+
+      <div class="art small tilt-right">
+        <img src="assets/art/traditional-2.jpg" alt="Painting of a woman in warm light">
+      </div>
+
+      <div class="art medium tilt-left">
+        <img src="assets/art/traditional-3.jpg" alt="Traditional artwork">
+      </div>
+    </div>
+
+    <!-- PAGE 7: CONTACT -->
+
+    <div class="page" id="contact">
+      <img src="assets/pages/7.png" width="2000" height="1429" alt="Contact page with QR code and creative license">
+      <a class="home-link" href="#home">HOME</a>
+    </div>
+
+    <!-- PAGE 8: THANKS -->
+
+    <div class="page" id="thanks">
+      <img src="assets/pages/8.png" width="2000" height="1429" alt="Thanks">
+      <a class="home-link" href="#home">HOME</a>
+    </div>
+
+  </main>
+
+  <!-- cursor animation is inside this empty space -->
+
+  <div id="sketch-holder"></div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
